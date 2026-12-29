@@ -1,0 +1,6 @@
+title: test
+pages:
+  - title: Readme
+    file: README.md
+  - title: Overview
+    file: docs/site/overview.md
